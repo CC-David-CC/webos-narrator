@@ -1,0 +1,135 @@
+{
+  "schema": 1,
+  "model": "KittenML/kitten-tts-micro-0.8",
+  "modelRevision": "1ccf72b2c2048fd17efac7de2fab32d10e225084",
+  "sdkRevision": "c846fe92858f3447f4912226471f5a63983b3f94",
+  "onnxruntimeWeb": "1.26.0",
+  "files": [
+    {
+      "path": "runtime/english/en_list",
+      "bytes": 102788,
+      "sha256": "24eb79018ed6253c10682096de672ce9265c1fe15c3e19e7f754d57a0fcd9790",
+      "origin": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/59eb19938f12e30881c81d86ce4a7de25414c9f4/dictsource/en_list"
+    },
+    {
+      "path": "runtime/english/en_rules",
+      "bytes": 161691,
+      "sha256": "8e75e9341ea735cc514b29a7d3a95c6c241c1cc176ad43e5699b8f7f66ab3194",
+      "origin": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/59eb19938f12e30881c81d86ce4a7de25414c9f4/dictsource/en_rules"
+    },
+    {
+      "path": "runtime/licenses/KittenML-Apache-2.0.txt",
+      "bytes": 10706,
+      "sha256": "ca47d208e3861e3e83166fa7ce6849802d8941a15ae49452eebec84325bcc527",
+      "origin": "https://raw.githubusercontent.com/KittenML/KittenTTS-web/c846fe92858f3447f4912226471f5a63983b3f94/LICENSE"
+    },
+    {
+      "path": "runtime/licenses/LAME-COPYING.txt",
+      "bytes": 25284,
+      "sha256": "bfe4a52dc4645385f356a8e83cc54216a293e3b6f1cb4f79f5fc0277abf937fd",
+      "origin": "https://github.com/arseneyr/lame/blob/98db548e8e851defbba3184125ce10725355c332/COPYING"
+    },
+    {
+      "path": "runtime/licenses/LGPL-2.1.txt",
+      "bytes": 26419,
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "origin": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt"
+    },
+    {
+      "path": "runtime/licenses/ONNX-Runtime-MIT.txt",
+      "bytes": 1073,
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "origin": "https://cdn.jsdelivr.net/gh/microsoft/onnxruntime@v1.26.0/LICENSE"
+    },
+    {
+      "path": "runtime/licenses/ONNX-Runtime-third-party.txt",
+      "bytes": 331175,
+      "sha256": "fb0af774b4d7cffc5b9d046f2aaeade2f37df2f80abf8033c95dfffcc77a8866",
+      "origin": "https://pypi.org/project/onnxruntime/1.26.0/#files"
+    },
+    {
+      "path": "runtime/licenses/eSpeak-NG-COPYING.txt",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "origin": "https://raw.githubusercontent.com/espeak-ng/espeak-ng/59eb19938f12e30881c81d86ce4a7de25414c9f4/COPYING"
+    },
+    {
+      "path": "runtime/licenses/pako-MIT.txt",
+      "bytes": 1104,
+      "sha256": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539",
+      "origin": "https://cdn.jsdelivr.net/npm/pako@2.1.0/LICENSE"
+    },
+    {
+      "path": "runtime/licenses/pako-zlib.txt",
+      "bytes": 976,
+      "sha256": "b8b8e497c7f47c0cab90af90f087ccf77baf4f57539ca2be2e9be9f0cdb26dc3",
+      "origin": "https://cdn.jsdelivr.net/npm/pako@2.1.0/lib/zlib/deflate.js"
+    },
+    {
+      "path": "runtime/licenses/wasm-media-encoders.txt",
+      "bytes": 1070,
+      "sha256": "7f766c19bc26ca14d9dad1bf102211f12b0a5c139f66e1132a9867fcfa04bdf0",
+      "origin": "https://raw.githubusercontent.com/arseneyr/wasm-media-encoders/4a45333baadbab312d1cc0911151dfad23157c51/LICENSE"
+    },
+    {
+      "path": "runtime/model/config.json",
+      "bytes": 473,
+      "sha256": "1f0bd2208348f9211cb0da64fcd1536eb28228571cc6b09e767eb6e203a0a532",
+      "origin": "https://huggingface.co/KittenML/kitten-tts-micro-0.8/resolve/1ccf72b2c2048fd17efac7de2fab32d10e225084/config.json"
+    },
+    {
+      "path": "runtime/model/kitten_tts_micro_v0_8.onnx",
+      "bytes": 41384970,
+      "sha256": "95481626fee1ba70ce683e69c534fc7cb38433c46ce42d3abbeafb4b9f1a4123",
+      "origin": "https://huggingface.co/KittenML/kitten-tts-micro-0.8/resolve/1ccf72b2c2048fd17efac7de2fab32d10e225084/kitten_tts_micro_v0_8.onnx"
+    },
+    {
+      "path": "runtime/model/voices.npz",
+      "bytes": 3278902,
+      "sha256": "112710c1be8ad0e967c190fb0fd95cbe5848ec4791b93209f20b28b7da20dac1",
+      "origin": "https://huggingface.co/KittenML/kitten-tts-micro-0.8/resolve/1ccf72b2c2048fd17efac7de2fab32d10e225084/voices.npz"
+    },
+    {
+      "path": "runtime/vendor/kittentts-web.js",
+      "bytes": 1248224,
+      "sha256": "6bbc1d35555d6c7f25dc9d69c9f870f5d436b6040a58240ab61c30d60126899c",
+      "origin": "https://raw.githubusercontent.com/KittenML/KittenTTS-web/c846fe92858f3447f4912226471f5a63983b3f94/examples/html/assets/kittentts-web.js"
+    },
+    {
+      "path": "runtime/vendor/mp3.mjs",
+      "bytes": 4281,
+      "sha256": "7d0d73e2e707de4701a343823e79dc50069112f91ade037fdf3b1c27a2748bc0",
+      "origin": "https://registry.npmjs.org/wasm-media-encoders/-/wasm-media-encoders-0.7.0.tgz#MP3-ES-module-see-THIRD_PARTY.md"
+    },
+    {
+      "path": "runtime/vendor/mp3.wasm",
+      "bytes": 132999,
+      "sha256": "85e81719250b9a667b1258143f689dda70e3e57a7e7c29ab0b4cef65c8f6eb9a",
+      "origin": "https://registry.npmjs.org/wasm-media-encoders/-/wasm-media-encoders-0.7.0.tgz#package/wasm/mp3.wasm"
+    },
+    {
+      "path": "runtime/vendor/ort-wasm-simd-threaded.mjs",
+      "bytes": 24180,
+      "sha256": "2de262ca1fe2d6e0ef9236bf77632fa01de232ce7b6a33071c37637ee53f4669",
+      "origin": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.26.0.tgz#package/dist/ort-wasm-simd-threaded.mjs"
+    },
+    {
+      "path": "runtime/vendor/ort-wasm-simd-threaded.wasm",
+      "bytes": 13022405,
+      "sha256": "040d52ce5066707a10d45cb9500c35e70a9c2fb33c4fb63428da9ae45b956b97",
+      "origin": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.26.0.tgz#package/dist/ort-wasm-simd-threaded.wasm"
+    },
+    {
+      "path": "third-party-source/encoder-source.tar.gz",
+      "bytes": 47794,
+      "sha256": "3e8651c3e13f811b6d9877e71948400c8a85bac7d995bc1cdbf241ac98e16812",
+      "origin": "https://codeload.github.com/arseneyr/wasm-media-encoders/tar.gz/4a45333baadbab312d1cc0911151dfad23157c51#build-sources"
+    },
+    {
+      "path": "third-party-source/lame-source.tar.gz",
+      "bytes": 1536062,
+      "sha256": "ed3a6fa3ff2a9780552fa14c1228d3cd006f2e396128a62212617e387e2af996",
+      "origin": "https://codeload.github.com/arseneyr/lame/tar.gz/98db548e8e851defbba3184125ce10725355c332"
+    }
+  ]
+}

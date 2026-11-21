@@ -1,0 +1,20 @@
+{
+  "name": "webos-narrator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./app.mjs",
+    "./speech": "./runtime/speech.mjs",
+    "./audio": "./runtime/audio.mjs"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "verify": "node scripts/inventory.mjs --check",
+    "inventory": "node scripts/inventory.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "type": "webos-narration",
+  "title": "Marietta station",
+  "voice": "bella",
+  "speed": 1,
+  "text": "Good morning from Marietta. The last train leaves the station at noon."
+}

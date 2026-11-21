@@ -1,0 +1,27 @@
+:host { color-scheme:light; color:#202925; font:14px/1.45 "Instrument Sans",system-ui,sans-serif; background:#eeefe9; container-type:inline-size }
+* { box-sizing:border-box } [hidden] { display:none!important }
+main { margin:0 auto; max-width:1040px; padding:clamp(14px,3.4cqw,36px); min-width:0 }
+.mast,.brand,.document-actions,.paper-foot,.output-head,.exports,.setting,.run-actions {display:flex;align-items:center;gap:9px}
+.mast,.paper-foot,.output-head,.setting {justify-content:space-between}.mast {margin-bottom:19px; flex-wrap:wrap}
+.brand {gap:10px}.mark {width:32px;height:32px;display:block}
+h1,h2,p {margin:0}h1 {font:500 30px/1.1 "Baskervville",Georgia,serif;letter-spacing:-1.1px}
+h2 {font-size:15px;font-weight:650}.desk {display:grid;grid-template-columns:minmax(0,1fr) 218px;border:1px solid #cbd1c5;border-radius:12px;overflow:hidden;background:#fffef8}
+.paper {padding:clamp(18px,3cqw,34px);display:flex;flex-direction:column;min-width:0}
+aside {background:#e6ebe2;border-left:1px solid #cbd1c5;padding:21px 17px}
+button,select {font:inherit;color:inherit;background:#fffef8;border:1px solid #a7b5a9;border-radius:6px;padding:7px 11px;cursor:pointer}
+button:hover:not(:disabled) {background:#e5ede4}button:disabled {opacity:.47;cursor:default}
+:focus-visible {outline:3px solid #2d7664;outline-offset:2px}.label,.setting,.paper-foot,.output-head span,.output p {color:#475b50}
+.label,.setting {font-size:12px;font-weight:650}.title,textarea {display:block;width:100%;border:0;background:transparent;color:#202925}
+.title {font:400 clamp(24px,4cqw,42px)/1.2 "Baskervville",Georgia,serif;letter-spacing:-.045em;padding:5px 0 13px;border-bottom:1px solid #d0d6c9}
+.script-label {margin:17px 0 7px}textarea {font:18px/1.65 "Baskervville",Georgia,serif;min-height:200px;resize:vertical;padding:3px 2px;flex:1}
+.paper-foot {font-size:12px;border-top:1px solid #d0d6c9;padding-top:9px;margin-top:10px}.paper-foot button {font:inherit}
+.voices {display:grid;border:0;margin:12px 0 17px;padding:0;gap:6px}.voices legend {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.voices label {display:flex;align-items:center;gap:9px;border:1px solid #bbc8ba;border-radius:7px;padding:9px 10px;cursor:pointer;background:#f3f5ed}
+.voices label:has(:checked) {border-color:#45705b;background:#fbfdf5}.voices span {font-weight:650}.voices small {display:block;font-weight:400;font-size:12px;color:#4b6052}
+input[type=radio],input[type=range] {accent-color:#2e624d}input[type=range],select {width:100%}.setting {margin:13px 0 4px}
+.run-actions {flex-wrap:wrap;gap:6px;margin-top:18px}.run-actions button {flex:auto}.primary {background:#2c5949;color:white;border-color:#2c5949}.primary:hover:not(:disabled){background:#204535}
+.output {margin-top:13px;padding:14px 18px;border:1px solid #cbd1c5;border-radius:10px;background:#f7f8f1}.output p {font-size:13px;margin:5px 0 9px;overflow-wrap:anywhere}
+.output audio {width:100%;height:36px;margin:3px 0 9px}.exports {flex-wrap:wrap}.exports button {font-size:13px}
+@container(max-width:570px){.desk{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid #cbd1c5}.voices{grid-template-columns:1fr 1fr}.paper{padding:16px}textarea{min-height:145px}.mast{gap:8px}.run-actions{max-width:340px}}
+
+.document-actions a {color:#28553e;text-underline-offset:3px;font-size:12px;padding:4px}

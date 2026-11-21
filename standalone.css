@@ -1,0 +1,2 @@
+html,body { margin:0; color:#202925;background:#eeefe9;font-family:system-ui,sans-serif }
+#app { min-height:70vh } #offline { max-width:1040px;box-sizing:border-box;margin:0 auto;padding:0 clamp(14px,4vw,36px) 16px;color:#526257;font-size:12px }

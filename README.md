@@ -2,6 +2,10 @@
 
 Write a script, pick Bella or Bruno, then read it aloud or export it as a recording. KittenTTS 0.8 Micro runs on the device. The model, voices, English pronunciation data, ONNX runtime, and MP3 encoder are included. The same implementation runs as a standalone offline app and as a native window in the KSU WebOS desktop.
 
+Open **Audio Tools → Narrator** on [ksu.codes](https://ksu.codes). [Live browser review and screenshots](docs/live-review/README.md).
+
+![Narrator with a manuscript and its rendered recording on the WebOS desktop](docs/live-review/desktop.png)
+
 ## Run locally
 
 From the extracted repository, run `npm start` with Node.js 20 or newer. Open <http://127.0.0.1:8080/>. The server uses only Node built-ins and can start on a disconnected machine. An alternative is `python3 -m http.server 8080 --bind 127.0.0.1` from this directory.

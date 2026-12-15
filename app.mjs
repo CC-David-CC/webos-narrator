@@ -218,6 +218,19 @@ export function mount(host = {}) {
     const launch = files?.launch();
     if (launch) await openAccount(launch.path, launch.sha256);
   });
+  function focusManuscript() {
+    if (doc.defaultView?.matchMedia('(pointer: coarse)').matches) return;
+    const previous = doc.activeElement;
+    const previousInApp = root.activeElement;
+    void ready.then(() => {
+      // A file may still be opening. Do not take focus back after the user moves it.
+      if (closed || !element.isConnected || text.disabled || doc.activeElement !== previous ||
+          root.activeElement !== previousInApp) return;
+      const window = element.closest('.window');
+      if (window && !window.classList.contains('focused')) return;
+      text.focus({ preventScroll:true });
+    });
+  }
   async function requestClose() {
     if (writing) return false;
     const at = revision;
@@ -228,7 +241,7 @@ export function mount(host = {}) {
     }
     acceptedClose = revision; return true;
   }
-  return { element, ready, focus: () => text.focus(), requestClose,
+  return { element, ready, focus: focusManuscript, requestClose,
     lifecycle: { snapshot, subscribe(fn) { observers.add(fn); return () => observers.delete(fn); },
       async quiesce() {
         if (writing) throw new Error('Finish the current Files operation first.');

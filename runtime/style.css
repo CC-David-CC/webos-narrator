@@ -1,4 +1,11 @@
-:host { color-scheme:light; color:#202925; font:14px/1.45 "Instrument Sans",system-ui,sans-serif; background:#eeefe9; container-type:inline-size }
+/* The desktop sets colors on the shadow host. Keep the Narrator paper palette in both editions. */
+:host {
+  color-scheme:light;
+  color:#202925 !important;
+  background:#eeefe9 !important;
+  font:14px/1.45 "Instrument Sans",system-ui,sans-serif;
+  container-type:inline-size;
+}
 * { box-sizing:border-box } [hidden] { display:none!important }
 main { margin:0 auto; max-width:1040px; padding:clamp(14px,3.4cqw,36px); min-width:0 }
 .mast,.brand,.document-actions,.paper-foot,.output-head,.exports,.setting,.run-actions {display:flex;align-items:center;gap:9px}

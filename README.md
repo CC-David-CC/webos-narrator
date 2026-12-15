@@ -10,12 +10,23 @@ Open **Audio Tools → Narrator** on [ksu.codes](https://ksu.codes). [Live brows
 
 Open Narrator with the keyboard and start typing in **Manuscript**. On a touch screen, tap the manuscript to bring up the keyboard. Use **Save script to Files** for an editable copy. Choose **Render audio**, then **Save audio to Files** for a recording. Reopen the script when you want to change the words.
 
-| Chromium graphics mode | Browser checks on this review branch |
+| Chromium renderer and layout | Hosted guest checks |
 | --- | --- |
-| NVIDIA RTX PRO 6000 | Desktop keyboard focus, window controls, offline WAV export and signed-in Files passed. |
-| SwiftShader software rendering | Emulated phone layout, touch launch, offline WAV export and signed-in desktop Files passed. |
+| NVIDIA RTX PRO 6000, 1366 px desktop | Keyboard launch focused the manuscript. Minimize, restore, resize, maximize and side-by-side Files passed. |
+| SwiftShader software, 390 px emulated phone | Full-width editor opened without focusing a text field. Script import, recovery, WAV and MP3 export passed. |
 
-The tested WAV workflow works with software rendering. Both desktop runs saved a 24 kHz recording, checked the downloaded bytes and reopened the script after a fresh sign-in. These checks used an isolated WebOS instance with the matching Desktop changes. Physical phones, MP3 and the hosted rollout still need verification.
+Verified on [ksu.codes](https://ksu.codes) with viewer `30ba80bff412e2534ba27bbacbb2f3a7ff87028889efce2f2e8c832b20286640` and application bundle `ba6fc66d16b824560aa49d330d268032a187c08545bbeb85ae963ac4335557ec`.
+
+Both guest cases saved and reopened the exact script, preserved the draft after
+invalid import, and exported non-silent 24 kHz mono WAV and MP3 recordings. The
+downloaded MP3 decoded successfully on both renderers. **Stop** interrupted
+Read aloud and the editor was ready for another render. The offline
+edition verified all 23 cached assets, restored its draft after a reload with
+networking disabled and generated another WAV.
+
+Signed-in desktop cases on both renderers saved a script and WAV to Files,
+then reopened the exact script from the picker and Files after a fresh sign-in.
+WAV and MP3 work with software rendering. Physical touch was outside these checks.
 
 ## Run locally
 

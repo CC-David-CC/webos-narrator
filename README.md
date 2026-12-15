@@ -6,6 +6,17 @@ Open **Audio Tools → Narrator** on [ksu.codes](https://ksu.codes). [Live brows
 
 ![Narrator with a manuscript and its rendered recording on the WebOS desktop](docs/live-review/desktop.png)
 
+## Narrator in WebOS
+
+Open Narrator with the keyboard and start typing in **Manuscript**. On a touch screen, tap the manuscript to bring up the keyboard. Use **Save script to Files** for an editable copy. Choose **Render audio**, then **Save audio to Files** for a recording. Reopen the script when you want to change the words.
+
+| Chromium graphics mode | Browser checks on this review branch |
+| --- | --- |
+| NVIDIA RTX PRO 6000 | Desktop keyboard focus, window controls, offline WAV export and signed-in Files passed. |
+| SwiftShader software rendering | Emulated phone layout, touch launch, offline WAV export and signed-in desktop Files passed. |
+
+The tested WAV workflow works with software rendering. Both desktop runs saved a 24 kHz recording, checked the downloaded bytes and reopened the script after a fresh sign-in. These checks used an isolated WebOS instance with the matching Desktop changes. Physical phones, MP3 and the hosted rollout still need verification.
+
 ## Run locally
 
 From the extracted repository, run `npm start` with Node.js 20 or newer. Open <http://127.0.0.1:8080/>. The server uses only Node built-ins and can start on a disconnected machine. An alternative is `python3 -m http.server 8080 --bind 127.0.0.1` from this directory.
